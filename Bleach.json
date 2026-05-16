@@ -4,5 +4,14 @@
   "artist": "Tite kubo",
   "author": "",
   "cover": "",
-  "chapters": {}
+  "chapters": {
+    "1": {
+      "title": "1",
+      "volume": "1",
+      "last_updated": "1778891194",
+      "groups": {
+        "": "https://w44.bleach-read.com/manga/bleach-chapter-1/"
+      }
+    }
+  }
 }
